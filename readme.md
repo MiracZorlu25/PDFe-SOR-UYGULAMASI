@@ -58,4 +58,5 @@ OPENAI_API_KEY=gizli_api_anahtarınız
 
 ## Lisans
 -------
-Çoklu PDF Sohbet Uygulaması
+Çoklu PDF Sohbet Uygulaması"# PDFE-SOR-UYGULAMASI" 
+"# PDFE-SOR-UYGULAMASI" 
