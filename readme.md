@@ -61,3 +61,4 @@ OPENAI_API_KEY=gizli_api_anahtarınız
 Çoklu PDF Sohbet Uygulaması"# PDFE-SOR-UYGULAMASI" 
 "# PDFE-SOR-UYGULAMASI" 
 "# PDFE-SOR-UYGULAMASI" 
+"# PDFe-SOR-UYGULAMASI" 
